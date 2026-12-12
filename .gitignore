@@ -1,0 +1,16 @@
+
+/target/
+
+# TestNG generated reports
+/test-output/
+/Reports/
+
+# Screenshots
+/screenshot/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+

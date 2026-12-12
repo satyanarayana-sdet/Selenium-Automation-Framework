@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ORM_Testing Suite">
+
+	<test name="Chrome Tests">
+		<!--  <parameter name="browser" value="chrome" />-->
+		<classes>
+			<!-- <class name="Tests.Fun_test"/> -->
+			<class name="Tests.DataDrivenLogin">
+				<methods>
+					<include name="loginTest" />
+				</methods>
+			</class>
+		</classes>
+
+	</test>
+	
+	<!--<<test name="firefox tests">
+		<parameter name="browser" value="firefox" />
+		<classes>
+			<class name="Tests.DataDrivenLogin">
+				<methods>
+					<include name="loginTest()" />
+				</methods>
+			</class>
+		</classes>
+	</test> -->
+	<listeners>
+
+    <listener class-name="Listeners.TestListener"/>
+
+</listeners>
+
+
+
+</suite>
